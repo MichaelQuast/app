@@ -1,0 +1,43 @@
+
+{
+  "app.title": "FitnessApp",
+  "common.cancel": "Cancel",
+  "common.done": "Done",
+  "common.delete": "Delete",
+  "common.logout": "Logout",
+  "common.user": "User",
+  "common.language": "Language",
+
+  "login.username": "Username",
+  "login.password": "Password",
+  "login.login": "Login",
+  "login.register": "Register",
+  "login.error.missing": "Enter a username and password",
+  "login.error.invalid": "Invalid username or password",
+
+  "register.error.shortpw": "Password must be at least 6 characters long",
+  "register.error.exists": "Username already exists",
+  "register.success": "User {name} has been registered",
+
+  "change.oldpw": "Old Password",
+  "change.newpw": "New Password",
+  "change.submit": "Change",
+  "change.back": "Back",
+  "change.error.same": "Old and new password cannot be the same",
+  "change.error.fail": "Error while changing password",
+  "change.error.wrong": "Old password is incorrect",
+
+  "dashboard.createworkout": "Create Workout",
+  "dashboard.startworkout": "Start Workout",
+
+  "create.workoutname": "Workout Name",
+  "create.addexercise": "Add Exercise",
+  "create.name": "Exercise Name",
+
+  "workout.weight": "Weight",
+  "workout.reps": "Reps",
+  "workout.pause": "Pause",
+  "workout.next_exercise": "Next Exercise: {name}",
+  "workout.next_none": "Next Exercise: ",
+  "workout.unknown_name": "Unknown Workout"
+}

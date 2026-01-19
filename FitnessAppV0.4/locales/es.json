@@ -1,0 +1,44 @@
+
+{
+  "app.title": "FitnessApp",
+  "common.cancel": "Cancelar",
+  "common.done": "Listo",
+  "common.delete": "Eliminar",
+  "common.logout": "Cerrar sesión",
+  "common.user": "Usuario",
+  "common.language": "Idioma",
+
+  "login.username": "Usuario",
+  "login.password": "Contraseña",
+  "login.login": "Iniciar sesión",
+  "login.register": "Registrarse",
+  "login.error.missing": "Introduce usuario y contraseña",
+  "login.error.invalid": "Usuario o contraseña incorrectos",
+
+  "register.error.shortpw": "La contraseña debe tener al menos 6 caracteres",
+  "register.error.exists": "El usuario ya existe",
+  "register.success": "Usuario {name} registrado",
+
+  "change.oldpw": "Contraseña anterior",
+  "change.newpw": "Nueva contraseña",
+  "change.submit": "Cambiar",
+  "change.back": "Atrás",
+  "change.error.same": "La nueva contraseña no puede ser igual a la anterior",
+  "change.error.fail": "Error al cambiar la contraseña",
+  "change.error.wrong": "La contraseña anterior no es correcta",
+
+  "dashboard.createworkout": "Crear rutina",
+  "dashboard.startworkout": "Iniciar rutina",
+
+  "create.workoutname": "Nombre de la rutina",
+  "create.addexercise": "Añadir ejercicio",
+  "create.name": "Nombre del ejercicio",
+
+  
+  "workout.weight": "Peso",
+  "workout.reps": "Repeticiones",
+  "workout.pause": "Pausa",
+  "workout.next_exercise": "Siguiente ejercicio: {name}",
+  "workout.next_none": "Siguiente ejercicio: ",
+  "workout.unknown_name": "Rutina desconocida"
+}
